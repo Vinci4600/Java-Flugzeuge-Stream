@@ -1,18 +1,29 @@
-# Java-Flugzeuge-Stream
-<<<<<<< HEAD
+Java-Flugzeuge-Stream
+==========================================
+Beschreibung
 
-Ein kleines Java-Projekt zum Verwalten und Analysieren von Flugzeugen.  
-Das Projekt wurde im Rahmen des Moduls 323 erstellt und zeigt den Einsatz von Funktionalem Programieren  Java Streams.
+Dieses Projekt wurde im Rahmen des Moduls 323 entwickelt und beschäftigt sich mit der Verwaltung und Analyse von Flugzeugdaten in Java. Der Schwerpunkt liegt auf der funktionalen Programmierung und der Verwendung von Java Streams.
+==========================================
+Zweck des Projekts
 
-##  Features
+Anhand einer Liste von Flugzeugen werden verschiedene Daten verarbeitet. Dazu gehören beispielsweise das Modell, der Flughafen, das Gewicht und das Alter eines Flugzeugs.
 
-- Verwaltung einer Liste von Flugzeugen (Modell, Flughafen, Gewicht, etc.)
-- Filtern der Flugzeuge nach bestimmten Kriterien mithilfe von Streams
-- Sortieren der Flugzeuge (z. B. nach Model, Alter)
-- Ausgabe von Statistiken (z. B. durchschnittliches Gewicht)
-- Verwendung moderner Java-Features wie `stream()`, `filter()`, `map()`, `sorted()`
+Die Daten können mithilfe von Java Streams:
 
+gefiltert,
+sortiert,
+umgewandelt und
+statistisch ausgewertet werden.
 
-=======
-Kleines Java-Projekt zum Verwalten von Flugzeugen mit Streams
->>>>>>> 00e45a43fd430e1fcc458bd22f5b5b80f7920dfe
+Dabei kommen unter anderem stream(), filter(), map() und sorted() zum Einsatz.
+============================================
+Ausführung
+
+Das Projekt kann in einer Java-Entwicklungsumgebung wie IntelliJ IDEA ausgeführt werden.
+
+Projekt herunterladen oder klonen
+Projekt in einer Java-IDE öffnen
+Die benötigten Java-Dateien kompilieren
+Die main-Methode des Projekts starten
+
+Voraussetzung ist eine installierte Java-Version
