@@ -25,11 +25,11 @@ Das Projekt kann in einer Java-Entwicklungsumgebung wie IntelliJ IDEA ausgeführ
 
 1. Projekt herunterladen oder klonen
 <img width="1119" height="554" alt="image" src="https://github.com/user-attachments/assets/d34510ac-225a-4c9d-8572-9fe6eb48d00d" />
-3. ZIP-Datei extrahieren
+2. ZIP-Datei extrahieren
  <img width="836" height="200" alt="image" src="https://github.com/user-attachments/assets/e52d6fe7-02ca-4353-b6cd-665d4243fb41" />
-4. Projekt in einer Java-IDE öffnen
+3. Projekt in einer Java-IDE öffnen
 <img width="1840" height="1131" alt="image" src="https://github.com/user-attachments/assets/737fe56b-e572-44e4-94f8-1efacf969e8e" />
-5. Die `main`-Methode des Projekts starten
+4. Die `main`-Methode des Projekts starten
 <img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/4cae91ed-f3ee-4720-b72e-a6a6e469ec9a" />
 
 
